@@ -1,0 +1,5 @@
+{
+  "name": "quizdash",
+  "main": "party/quiz-session.ts",
+  "compatibilityDate": "2024-01-01"
+}
